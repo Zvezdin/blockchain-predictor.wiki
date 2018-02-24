@@ -12,6 +12,6 @@ The trained model weights, model architectures, training histories and performan
 
 # Additional experiments
 
-This section is about experiments conducted after the initial research plan that have shown increased performance or have a special behavior.
+Our network models include hundreds of parameters that have to be individually set to achieve an increased prediction performance.
 
-_No additional experiments conducted yet._
+We are currently developing a genetic framework that aims to automate neural architecture generation and hyperparameter optimization. Results of experiments conducted with this framework will be published here when available.
