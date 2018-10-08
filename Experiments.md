@@ -18,7 +18,7 @@ Where:
 * **datasetModel** denotes the certain model used in the experiment dataset and subsequently the neural model. "**matrix**" is used in LSTM experiments, while "**stacked**" is used with CNN.
 * **properties** is a list of property names, separated by a comma. These are the properties included in the dataset.
 * **target** is the name of the target property
-* **normalization** is the name of the normalization strategy used. In [the paper](https://github.com/Zvezdin/blockchain-predictor/blob/v0.1/paper/paper.pdf), **pixel** is defined as **image** and **property** is defined as **prop**.
+* **normalization** is the name of the normalization strategy used. In [the paper](https://github.com/Zvezdin/blockchain-predictor/blob/master/paper/paper.pdf), **pixel** is defined as **image** and **property** is defined as **prop**.
 * **window** is the window size of the dataset.
 
 The following files are available for each experiment:
