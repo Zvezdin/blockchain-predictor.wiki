@@ -1,5 +1,3 @@
-# Trained model weights
-
 The trained model weights, model architectures, training histories and performance visualizations are available for download in [release v0.1](https://github.com/Zvezdin/blockchain-predictor/releases/tag/v0.1). 
 
 Each experiment is named according to the following scheme:
