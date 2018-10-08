@@ -1,4 +1,4 @@
-# Experiments from the initial research plan
+# Experiments from the initial research
 
 ## CNN Activations
 
